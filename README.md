@@ -37,6 +37,8 @@ The script generates `cifar10_results.png` which contains:
 - Training and validation accuracy curves.
 - A prediction showcase of 12 test samples with green overlay for correct predictions and red overlay for incorrect predictions.
 
+![CIFAR-10 Results](cifar10_results.png)
+
 ## Repository Details
 - **Name**: `tensorflow-100-days-18-cifar10-classification`
 - **Description**: CIFAR-10 image classification using a VGG-like Convolutional Neural Network (CNN) with Batch Normalization, MaxPooling, and Dropout in TensorFlow 2.
